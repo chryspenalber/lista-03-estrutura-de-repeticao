@@ -1,4 +1,4 @@
-# 🔁 Exercícios de Estrutura de Repetição – Parte 1
+# 🔁 Exercícios de Estrutura de Repetição
 
 Este diretório contém soluções para os **exercícios 1 ao 20** da **Lista de Estrutura de Repetição**, baseados nos desafios do **PythonBrasil**, implementados em **JavaScript**.
 
@@ -8,7 +8,7 @@ Cada exercício foi desenvolvido com foco no **treinamento da lógica de program
 
 ## 🌐 Live Page
 
-[Clique aqui para acessar](https://chryspenalber.github.io/lista-03-estrutura-de-repeticao/)
+[Clique aqui](https://chryspenalber.github.io/lista-03-estrutura-de-repeticao/)
 
 ## 💻 Repositório
 
@@ -31,9 +31,6 @@ Os exercícios abordam desde os conceitos básicos de repetição até desafios 
 
 * 🌀 Estruturas de controle com `while` e `for`
 * 🔐 Validação de entradas de usuário
-* 🧮 Operações matemáticas e estatísticas
-* 🧾 Séries numéricas (Fibonacci, fatorial e tabuada)
-* 📊 Cálculo de populações e médias
 * 🔢 Identificação de números pares, ímpares, maiores e menores valores
 
 ---
@@ -67,19 +64,11 @@ Sinta-se à vontade para abrir *issues* ou enviar *pull requests* com melhorias,
 
 ### 📚 Referência
 
-Baseado nos exercícios do [PythonBrasil – Estrutura de Repetição](https://wiki.python.org.br/EstruturaDeRepeticao)
+Baseado nos exercícios do [PythonBrasil – Estrutura de Repetição](https://web.archive.org/web/20190105061552/https://wiki.python.org.br/EstruturaDeRepeticao)
 
 ---
 
 ## 👩‍💻 Autora
 
-**Chrystiana Penalber**
-📍 Lisboa, Portugal
 🌐 [LinkedIn](https://www.linkedin.com/in/chrystiana-penalber/)
 💾 [GitHub](https://github.com/chryspenalber)
-
----
-
-### 📝 Descrição curta para o GitHub
-
-> 🔁 Exercícios de Estrutura de Repetição – Parte 1. Implementação em JavaScript dos desafios do PythonBrasil, explorando laços, condições e manipulação de dados com visualização interativa na página.
