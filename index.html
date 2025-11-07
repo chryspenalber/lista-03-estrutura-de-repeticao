@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios Estrutura de Repetição</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <h1>Exercícios Estrutura de Decisão - Parte 1</h1>
+
+    <section class="exercicio">
+
+        <h2>Exercício 1:</h2>
+
+        <p class="descricao-exercicio">Faça um programa que peça um número, entre zero e cinco. Mostre uma mensagem caso o valor seja inválido e continue pedindo até que o usuário informe um valor válido.</p>
+
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+            <label for="numero-inserido">Número:</label>
+            <input type="number" name="numero-inserido" id="numero-inserido"><br><br>
+
+            <p id="res-numero"></p><br>
+            
+            <button onclick="exercicio1()">Verificar Número</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 2:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que leia um nome de usuário e a sua senha e não aceite a senha igual
+            ao nome do usuário, mostrando uma mensagem de erro e voltando a pedir as informações.</p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+    
+            <label for="user">Usuário:</label>
+            <input type="text" name="user" id="user"><br><br>
+            <label for="password">Senha:</label>
+            <input type="password" name="password" id="password"><br>
+    
+            <p id="res-senha"></p><br>
+    
+            <p class="observacao">Não use usuário e senha reais.</p><br>
+    
+            <button onclick="exercicio2()">Verificar Usuário</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 3:</h2>
+    
+        <p class="descricao-exercicio white-space-pre">Faça um programa que leia e valide as seguintes informações:
+            Nome: maior que 3 caracteres;
+            Idade: entre 0 e 150;
+            Salário: maior que zero;
+            Sexo: 'f' ou 'm';
+            Estado Civil: 's', 'c', 'v', 'd'.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+    
+            <p id="res-info"></p><br>
+    
+    
+            <button onclick="exercicio3()">Executar Código</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 4:</h2>
+    
+        <p class="descricao-exercicio">Supondo que a população de um país A seja da ordem de 80000 habitantes com uma taxa anual de crescimento de 3% e que a população de B seja 200000 habitantes com uma taxa de crescimento de 1.5%. Faça um programa que calcule e escreva o número de anos necessários para que a população do país A ultrapasse ou iguale a população do país B, mantidas as taxas de crescimento.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+    
+            <p id="res-anos"></p><br>
+    
+    
+            <button onclick="exercicio4()">Executar Código</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 5:</h2>
+    
+        <p class="descricao-exercicio">Altere o programa anterior permitindo ao usuário informar as populações e as taxas de crescimento iniciais. Valide a entrada e permita repetir a operação.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+            <label for="pop-A">População País A:</label>
+            <input type="text" name="pop-A" id="pop-A"><br><br>
+            <label for="cresc-A">Taxa de Crescimento País A (%):</label>
+            <input type="text" name="cresc-A" id="cresc-A"><br><br>
+
+            <label for="pop-B">População País B:</label>
+            <input type="text" name="pop-B" id="pop-B"><br><br>
+            <label for="cresc-B">Taxa de Crescimento País B (%):</label>
+            <input type="text" name="cresc-B" id="cresc-B"><br><br>
+    
+            <p id="res-anos2"></p><br>
+    
+    
+            <button onclick="exercicio5()">Executar Código</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 6:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que imprima na tela os números de 1 a 15, um abaixo do outro. Depois modifique o programa para que ele mostre os números um ao lado do outro.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+           <p id="res-imprime-vertical"></p><br>
+           <p id="res-imprime-horizontal"></p><br>
+    
+    
+            <button onclick="exercicio6()">Mostrar números</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 7:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que leia 5 números e informe o maior número.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+           <p id="res-mostra-maior"></p><br>    
+    
+            <button onclick="exercicio7()">Executar Código</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 8:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que leia 5 números e informe a soma e a média dos números.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+           <p id="res-soma-media"></p><br>    
+    
+            <button onclick="exercicio8()">Executar Código</button>
+        </div>
+    </section>
+
+    <section class="exercicio">
+    
+        <h2>Exercício 9:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que imprima na tela apenas os números ímpares entre 1 e 50.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+           <p id="res-impares"></p><br>    
+    
+            <button onclick="exercicio9()">Executar Código</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 10:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que receba dois números inteiros e gere os números inteiros que
+            estão no intervalo compreendido por eles.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+            <label for="num-1">Primeiro número:</label>
+            <input type="number" name="num-1" id="num-1"><br><br>
+
+            <label for="num-2">Segundo número:</label>
+            <input type="number" name="num-2" id="num-2"><br><br>
+    
+            <p id="res-intervalo"></p><br>
+    
+            <button onclick="exercicio10()">Executar Código</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 11:</h2>
+    
+        <p class="descricao-exercicio">Altere o programa anterior para mostrar no final a soma dos números.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+            <label for="number-1">Primeiro número:</label>
+            <input type="number" name="number-1" id="number-1"><br><br>
+
+            <label for="number-2">Segundo número:</label>
+            <input type="number" name="number-2" id="number-2"><br><br>
+    
+            <p id="res-interv"></p><br>
+    
+            <button onclick="exercicio11()">Executar Código</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 12:</h2>
+    
+        <p class="descricao-exercicio">Desenvolva um gerador de tabuada, capaz de gerar a tabuada de qualquer número inteiro entre 1 a 10. O usuário deve informar de qual numero ele deseja ver a tabuada. 
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+            <label for="n-tabuada">Número (1 - 10):</label>
+            <input type="number" name="n-tabuada" id="n-tabuada"><br><br>
+    
+            <p id="res-tabuada"></p><br>
+    
+            <button onclick="exercicio12()">Gerar Tabuada</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 13:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que peça dois números, base e expoente, calcule e mostre o primeiro número elevado ao segundo número. Não utilize a função de potência da linguagem.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+            <label for="base">Base:</label>
+            <input type="number" name="base" id="base"><br><br>
+
+            <label for="expoente">Expoente:</label>
+            <input type="number" name="expoente" id="expoente"><br><br>
+    
+            <p id="res-potencia"></p><br>
+    
+            <button onclick="exercicio13()">Calcular Potência</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 14:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que peça 6 números inteiros, calcule e mostre a quantidade de números pares e a quantidade de números impares.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+            <p id="res-par-e-impar"></p><br>
+    
+            <button onclick="exercicio14()">Executar Código</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 15:</h2>
+    
+        <p class="descricao-exercicio">A série de Fibonacci é formada pela sequência 0,1,1,2,3,5,8,13,21,34,55,... Faça um programa capaz de gerar a série até o n−ésimo termo.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+            <label for="termo">Número do termo:</label>
+            <input type="number" name="termo" id="termo"><br><br>
+    
+            <p id="res-fibonacci"></p><br>
+    
+            <button onclick="exercicio15()">Gerar Fibonacci</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 16:</h2>
+    
+        <p class="descricao-exercicio">A série de Fibonacci é formada pela seqüência 0,1,1,2,3,5,8,13,21,34,55,... Faça um programa que gere a série até que o valor seja maior que 500.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+    
+            <p id="res-fibonacci2"></p><br>
+    
+            <button onclick="exercicio16()">Gerar Fibonacci</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 17:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que calcule o fatorial de um número inteiro fornecido pelo usuário. Ex.: 5!=5.4.3.2.1=120
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+            <label for="fatorial">Número:</label>
+            <input type="number" name="fatorial" id="fatorial"><br><br>
+    
+            <p id="res-fatorial"></p><br>
+    
+            <button onclick="exercicio17()">Calcular Fatorial</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 18:</h2>
+    
+        <p class="descricao-exercicio">Faça um programa que, dado um conjunto de N números, determine o menor valor, o maior valor e a soma dos valores.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+            <label for="n-quantidade">Quantidade de Números:</label>
+            <input type="number" name="n-quantidade" id="n-quantidade"><br><br>
+    
+            <p id="res-quantidade"></p><br>
+    
+            <button onclick="exercicio18()">Executar Código</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 19:</h2>
+    
+        <p class="descricao-exercicio">Altere o programa anterior para que ele aceite apenas números entre 0 e 1000.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+            <label for="n-quant">Quantidade de Números:</label>
+            <input type="number" name="n-quant" id="n-quant"><br><br>
+    
+            <p id="res-quant"></p><br>
+    
+            <button onclick="exercicio19()">Executar Código</button>
+        </div>
+    </section>
+    
+    <section class="exercicio">
+    
+        <h2>Exercício 20:</h2>
+    
+        <p class="descricao-exercicio">Altere o programa de cálculo do fatorial, permitindo ao usuário calcular o fatorial várias vezes e limitando o fatorial a números inteiros positivos e menores que 16.
+        </p>
+    
+        <div class="solucao-container">
+            <h3>Solução:</h3>
+
+            <label for="fatorial2">Número:</label>
+            <input type="number" name="fatorial2" id="fatorial2"><br><br>
+    
+            <p id="res-fatorial2"></p><br>
+    
+            <button onclick="exercicio17()">Calcular Fatorial</button>
+        </div>
+    </section>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
